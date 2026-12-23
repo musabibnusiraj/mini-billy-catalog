@@ -6,7 +6,7 @@ Open **index.html** in a browser. Search, filter by shop or category, select pro
 
 - For one product, open **Add Product → Product catalog**. Choose a product, edit the suggested details and save. A barcode scanned before opening the catalog stays on the form.
 - For a batch, open **More → Import products → Product catalog**. Select products and review the count before confirming. The normal plan limits apply. New items start with zero stock. Names already in the shop are skipped, including archived products.
-- In either picker, use **JSON** to open the downloaded selection or the full catalog. Mini Billy resolves IDs against its bundled snapshot. The file selects templates. It cannot replace prices, download arbitrary URLs or introduce unknown products. Update the bundled snapshot before distributing new IDs.
+- In either picker, use **JSON** to open the downloaded selection or the full catalog. Mini Billy resolves IDs against the latest catalog available on the device. The file selects templates. It cannot replace prices, download arbitrary URLs or introduce unknown products.
 
 These are sample items and illustrative AI-generated images. Review prices, costs, units and packaging before use. Catalog IDs are not retail barcodes.
 
@@ -30,7 +30,9 @@ The server listens on loopback only. Set PORT to choose another port. No externa
 
 Edit **catalog.json**, retain stable IDs and store WebP images under the shop and category directories. Run `node catalog.mjs --build` to validate the source and regenerate **catalog.js** for offline use.
 
-To refresh Mini Billy, mirror catalog.json and its image paths into assets/sample_products. Register new asset directories in pubspec.yaml and update sample_shop.dart for changes to starter shops. Run `flutter test test/product_catalog_test.dart` before shipping the app. The app works offline with its bundled snapshot.
+Mini Billy fetches [catalog.json](https://raw.githubusercontent.com/musabibnusiraj/mini-billy-catalog/main/catalog.json) and downloads WebP images on demand. Keep existing image paths stable for sample shops. Publish images before adding their IDs to the JSON. Use whole LKR amounts expressed in minor units. Keep each file under 1 MiB and images at most 2048 pixels on either side.
+
+A first download requires internet access. When used, catalog data refreshes after one hour and images after seven days. If refresh fails, the app uses the last valid copy. Saving or importing a product copies the selected photo into the shop's own storage. Updates to the public catalog leave saved products unchanged.
 
 ## Previews
 
