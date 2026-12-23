@@ -1,0 +1,129 @@
+﻿Shop type,Category,Item,Image path
+grocery,Rice & grains,Basmati Rice 1kg,grocery/rice-grains/basmati-rice-1kg.webp
+grocery,Rice & grains,Samba Rice 5kg,grocery/rice-grains/samba-rice-5kg.webp
+grocery,Rice & grains,Red Dhal 500g,grocery/rice-grains/red-dhal-500g.webp
+grocery,Vegetables & fruit,Potatoes,grocery/vegetables-fruit/potatoes.webp
+grocery,Dairy & eggs,Fresh Milk 1L,grocery/dairy-eggs/fresh-milk-1l.webp
+grocery,Dairy & eggs,Eggs (10),grocery/dairy-eggs/eggs-10.webp
+grocery,Beverages,Mineral Water 1.5L,grocery/beverages/mineral-water-1-5l.webp
+grocery,Beverages,Orange Juice 1L,grocery/beverages/orange-juice-1l.webp
+grocery,Snacks,Cream Crackers 190g,grocery/snacks/cream-crackers-190g.webp
+grocery,Snacks,Potato Chips 60g,grocery/snacks/potato-chips-60g.webp
+grocery,Household,Dish Wash Liquid 500ml,grocery/household/dish-wash-liquid-500ml.webp
+grocery,Household,Bathing Soap,grocery/household/bathing-soap.webp
+restaurant,Meals,Chicken Fried Rice,restaurant/meals/chicken-fried-rice.webp
+restaurant,Meals,Vegetable Kottu,restaurant/meals/vegetable-kottu.webp
+restaurant,Rice & curry,Rice & Curry (Chicken),restaurant/rice-curry/rice-curry-chicken.webp
+restaurant,Rice & curry,Rice & Curry (Vegetable),restaurant/rice-curry/rice-curry-vegetable.webp
+restaurant,Short eats,Fish Roll,restaurant/short-eats/fish-roll.webp
+restaurant,Short eats,Vegetable Roti,restaurant/short-eats/vegetable-roti.webp
+restaurant,Hot drinks,Milk Tea,restaurant/hot-drinks/milk-tea.webp
+restaurant,Hot drinks,Coffee,restaurant/hot-drinks/coffee.webp
+restaurant,Cold drinks,Iced Lime Juice,restaurant/cold-drinks/iced-lime-juice.webp
+restaurant,Cold drinks,Soft Drink 500ml,restaurant/cold-drinks/soft-drink-500ml.webp
+restaurant,Desserts,Watalappan,restaurant/desserts/watalappan.webp
+restaurant,Desserts,Ice Cream Cup,restaurant/desserts/ice-cream-cup.webp
+bakery,Bread,Sandwich Bread,bakery/bread/sandwich-bread.webp
+bakery,Bread,Milk Bread,bakery/bread/milk-bread.webp
+bakery,Cakes,Chocolate Cake Slice,bakery/cakes/chocolate-cake-slice.webp
+bakery,Cakes,Butter Cake 500g,bakery/cakes/butter-cake-500g.webp
+bakery,Pastries,Chicken Pastry,bakery/pastries/chicken-pastry.webp
+bakery,Pastries,Cream Bun,bakery/pastries/cream-bun.webp
+bakery,Sweets,Milk Toffee 250g,bakery/sweets/milk-toffee-250g.webp
+bakery,Sweets,Kokis 200g,bakery/sweets/kokis-200g.webp
+bakery,Beverages,Milk Tea,bakery/beverages/milk-tea.webp
+bakery,Beverages,Orange Juice 250ml,bakery/beverages/orange-juice-250ml.webp
+pharmacy,Tablets,Paracetamol 500mg (10),pharmacy/tablets/paracetamol-500mg-10.webp
+pharmacy,Tablets,Antihistamine 10mg (10),pharmacy/tablets/antihistamine-10mg-10.webp
+pharmacy,Syrups,Cough Syrup 100ml,pharmacy/syrups/cough-syrup-100ml.webp
+pharmacy,Syrups,ORS Sachet,pharmacy/syrups/ors-sachet.webp
+pharmacy,First aid,Antiseptic Liquid 100ml,pharmacy/first-aid/antiseptic-liquid-100ml.webp
+pharmacy,First aid,Adhesive Plasters (20),pharmacy/first-aid/adhesive-plasters-20.webp
+pharmacy,Baby care,"Baby Diapers (M, 10)",pharmacy/baby-care/baby-diapers-m-10.webp
+pharmacy,Baby care,Baby Lotion 200ml,pharmacy/baby-care/baby-lotion-200ml.webp
+pharmacy,Vitamins,Vitamin C 500mg (30),pharmacy/vitamins/vitamin-c-500mg-30.webp
+pharmacy,Vitamins,Multivitamin (30),pharmacy/vitamins/multivitamin-30.webp
+pharmacy,Personal care,Hand Sanitizer 100ml,pharmacy/personal-care/hand-sanitizer-100ml.webp
+pharmacy,Personal care,Face Masks (10),pharmacy/personal-care/face-masks-10.webp
+mobile,Phones,Smartphone 128GB,mobile/phones/smartphone-128gb.webp
+mobile,Phones,Keypad Phone,mobile/phones/keypad-phone.webp
+mobile,Chargers & cables,Fast Charger 20W,mobile/chargers-cables/fast-charger-20w.webp
+mobile,Chargers & cables,USB-C Cable 1m,mobile/chargers-cables/usb-c-cable-1m.webp
+mobile,Cases & covers,Back Cover (Clear),mobile/cases-covers/back-cover-clear.webp
+mobile,Cases & covers,Tempered Glass,mobile/cases-covers/tempered-glass.webp
+mobile,Earphones,Wired Earphones,mobile/earphones/wired-earphones.webp
+mobile,Earphones,Bluetooth Earbuds,mobile/earphones/bluetooth-earbuds.webp
+mobile,Memory cards,Memory Card 64GB,mobile/memory-cards/memory-card-64gb.webp
+mobile,Memory cards,Power Bank 10000mAh,mobile/memory-cards/power-bank-10000mah.webp
+mobile,Repairs,Screen Replacement,mobile/repairs/screen-replacement.webp
+mobile,Repairs,Software Repair,mobile/repairs/software-repair.webp
+clothing,Men,Men's Polo T-Shirt,clothing/men/mens-polo-t-shirt.webp
+clothing,Men,Men's Jeans,clothing/men/mens-jeans.webp
+clothing,Women,Women's Blouse,clothing/women/womens-blouse.webp
+clothing,Women,Cotton Saree,clothing/women/cotton-saree.webp
+clothing,Kids,Kids T-Shirt,clothing/kids/kids-t-shirt.webp
+clothing,Kids,School Uniform Set,clothing/kids/school-uniform-set.webp
+clothing,Shoes,Canvas Shoes,clothing/shoes/canvas-shoes.webp
+clothing,Shoes,Slippers,clothing/shoes/slippers.webp
+clothing,Accessories,Leather Belt,clothing/accessories/leather-belt.webp
+clothing,Accessories,Cap,clothing/accessories/cap.webp
+hardware,Tools,Claw Hammer,hardware/tools/claw-hammer.webp
+hardware,Tools,Screwdriver Set,hardware/tools/screwdriver-set.webp
+hardware,Paint,Emulsion Paint 4L,hardware/paint/emulsion-paint-4l.webp
+hardware,Paint,Paint Brush 2in,hardware/paint/paint-brush-2in.webp
+hardware,Electrical,LED Bulb 9W,hardware/electrical/led-bulb-9w.webp
+hardware,Electrical,Extension Cord 5m,hardware/electrical/extension-cord-5m.webp
+hardware,Plumbing,PVC Pipe 1/2in 3m,hardware/plumbing/pvc-pipe-1-2in-3m.webp
+hardware,Plumbing,Tap (Chrome),hardware/plumbing/tap-chrome.webp
+hardware,Building materials,Cement 50kg,hardware/building-materials/cement-50kg.webp
+hardware,Building materials,Nails 1kg,hardware/building-materials/nails-1kg.webp
+stationery,Books,Exercise Book 80 pages,stationery/books/exercise-book-80-pages.webp
+stationery,Books,Story Book,stationery/books/story-book.webp
+stationery,Pens & pencils,Ball Pen (Blue),stationery/pens-pencils/ball-pen-blue.webp
+stationery,Pens & pencils,Pencil HB,stationery/pens-pencils/pencil-hb.webp
+stationery,Paper,A4 Paper (500),stationery/paper/a4-paper-500.webp
+stationery,Paper,Colour Paper (50),stationery/paper/colour-paper-50.webp
+stationery,School supplies,School Bag,stationery/school-supplies/school-bag.webp
+stationery,School supplies,Geometry Box,stationery/school-supplies/geometry-box.webp
+stationery,Office supplies,Stapler,stationery/office-supplies/stapler.webp
+stationery,Office supplies,Marker Pen,stationery/office-supplies/marker-pen.webp
+beauty,Cosmetics,Lipstick,beauty/cosmetics/lipstick.webp
+beauty,Cosmetics,Face Powder,beauty/cosmetics/face-powder.webp
+beauty,Hair care,Shampoo 200ml,beauty/hair-care/shampoo-200ml.webp
+beauty,Hair care,Hair Oil 100ml,beauty/hair-care/hair-oil-100ml.webp
+beauty,Skin care,Face Wash 100ml,beauty/skin-care/face-wash-100ml.webp
+beauty,Skin care,Body Lotion 200ml,beauty/skin-care/body-lotion-200ml.webp
+beauty,Perfume,Perfume 50ml,beauty/perfume/perfume-50ml.webp
+beauty,Perfume,Body Spray,beauty/perfume/body-spray.webp
+beauty,Services,Haircut,beauty/services/haircut.webp
+beauty,Services,Facial,beauty/services/facial.webp
+produce,Vegetables,Tomatoes,produce/vegetables/tomatoes.webp
+produce,Vegetables,Carrots,produce/vegetables/carrots.webp
+produce,Vegetables,Potatoes,produce/vegetables/potatoes.webp
+produce,Fruit,Bananas,produce/fruit/bananas.webp
+produce,Fruit,Apples,produce/fruit/apples.webp
+produce,Fruit,Oranges,produce/fruit/oranges.webp
+produce,Leafy greens,Spinach (bunch),produce/leafy-greens/spinach-bunch.webp
+produce,Leafy greens,Kankun (bunch),produce/leafy-greens/kankun-bunch.webp
+produce,Roots,Ginger,produce/roots/ginger.webp
+produce,Spices,Turmeric Powder 100g,produce/spices/turmeric-powder-100g.webp
+auto,Spare parts,Brake Pads (Front),auto/spare-parts/brake-pads-front.webp
+auto,Spare parts,Air Filter,auto/spare-parts/air-filter.webp
+auto,Oil & fluids,Engine Oil 4L,auto/oil-fluids/engine-oil-4l.webp
+auto,Oil & fluids,Coolant 1L,auto/oil-fluids/coolant-1l.webp
+auto,Tyres,Motorcycle Tyre,auto/tyres/motorcycle-tyre.webp
+auto,Tyres,Tube,auto/tyres/tube.webp
+auto,Batteries,Car Battery 12V,auto/batteries/car-battery-12v.webp
+auto,Batteries,Bulb H4,auto/batteries/bulb-h4.webp
+auto,Service,Oil Change,auto/service/oil-change.webp
+auto,Service,Wheel Alignment,auto/service/wheel-alignment.webp
+general,Food,Rice 1kg,general/food/rice-1kg.webp
+general,Food,Biscuits 200g,general/food/biscuits-200g.webp
+general,Food,Instant Noodles,general/food/instant-noodles.webp
+general,Beverages,Mineral Water 1L,general/beverages/mineral-water-1l.webp
+general,Beverages,Soft Drink 1L,general/beverages/soft-drink-1l.webp
+general,Household,Washing Powder 1kg,general/household/washing-powder-1kg.webp
+general,Household,Candles (6),general/household/candles-6.webp
+general,Personal care,Toothpaste,general/personal-care/toothpaste.webp
+general,Personal care,Bathing Soap,general/personal-care/bathing-soap.webp
+general,Other,Batteries AA (4),general/other/batteries-aa-4.webp
