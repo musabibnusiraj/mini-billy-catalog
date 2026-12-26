@@ -31,6 +31,10 @@
       "name": "Clothing & fashion"
     },
     {
+      "id": "fancy",
+      "name": "Fancy shop"
+    },
+    {
       "id": "jewellery",
       "name": "Jewellery"
     },
@@ -1753,6 +1757,116 @@
       "costMinor": 220000,
       "trackStock": true,
       "image": "computer/speakers/usb-desktop-speaker.webp"
+    },
+    {
+      "id": "fancy/butterfly-hair-clips-pair",
+      "shop": "fancy",
+      "category": "Hair accessories",
+      "name": "Butterfly Hair Clips (Pair)",
+      "unit": "pack",
+      "priceMinor": 35000,
+      "costMinor": 18000,
+      "trackStock": true,
+      "image": "fancy/hair-accessories/butterfly-hair-clips-pair.webp"
+    },
+    {
+      "id": "fancy/satin-scrunchies-3",
+      "shop": "fancy",
+      "category": "Hair accessories",
+      "name": "Satin Scrunchies (3)",
+      "unit": "pack",
+      "priceMinor": 45000,
+      "costMinor": 25000,
+      "trackStock": true,
+      "image": "fancy/hair-accessories/satin-scrunchies-3.webp"
+    },
+    {
+      "id": "fancy/pearl-hoop-earrings",
+      "shop": "fancy",
+      "category": "Jewellery",
+      "name": "Pearl Hoop Earrings",
+      "unit": "pair",
+      "priceMinor": 75000,
+      "costMinor": 39000,
+      "trackStock": true,
+      "image": "fancy/jewellery/pearl-hoop-earrings.webp"
+    },
+    {
+      "id": "fancy/heart-pendant-necklace",
+      "shop": "fancy",
+      "category": "Jewellery",
+      "name": "Heart Pendant Necklace",
+      "unit": "pcs",
+      "priceMinor": 120000,
+      "costMinor": 68000,
+      "trackStock": true,
+      "image": "fancy/jewellery/heart-pendant-necklace.webp"
+    },
+    {
+      "id": "fancy/zip-coin-purse",
+      "shop": "fancy",
+      "category": "Bags & wallets",
+      "name": "Zip Coin Purse",
+      "unit": "pcs",
+      "priceMinor": 65000,
+      "costMinor": 37000,
+      "trackStock": true,
+      "image": "fancy/bags-wallets/zip-coin-purse.webp"
+    },
+    {
+      "id": "fancy/tan-wallet",
+      "shop": "fancy",
+      "category": "Bags & wallets",
+      "name": "Tan Wallet",
+      "unit": "pcs",
+      "priceMinor": 165000,
+      "costMinor": 95000,
+      "trackStock": true,
+      "image": "fancy/bags-wallets/tan-wallet.webp"
+    },
+    {
+      "id": "fancy/teddy-bear-keyring",
+      "shop": "fancy",
+      "category": "Gifts & accessories",
+      "name": "Teddy Bear Keyring",
+      "unit": "pcs",
+      "priceMinor": 55000,
+      "costMinor": 30000,
+      "trackStock": true,
+      "image": "fancy/gifts-accessories/teddy-bear-keyring.webp"
+    },
+    {
+      "id": "fancy/ribbon-gift-box",
+      "shop": "fancy",
+      "category": "Gifts & accessories",
+      "name": "Ribbon Gift Box",
+      "unit": "pcs",
+      "priceMinor": 40000,
+      "costMinor": 22000,
+      "trackStock": true,
+      "image": "fancy/gifts-accessories/ribbon-gift-box.webp"
+    },
+    {
+      "id": "fancy/pocket-mirror",
+      "shop": "fancy",
+      "category": "Gifts & accessories",
+      "name": "Pocket Mirror",
+      "unit": "pcs",
+      "priceMinor": 60000,
+      "costMinor": 34000,
+      "trackStock": true,
+      "image": "fancy/gifts-accessories/pocket-mirror.webp"
+    },
+    {
+      "id": "fancy/mini-shoulder-bag",
+      "shop": "fancy",
+      "category": "Bags & wallets",
+      "name": "Mini Shoulder Bag",
+      "unit": "pcs",
+      "priceMinor": 280000,
+      "costMinor": 175000,
+      "trackStock": true,
+      "image": "fancy/bags-wallets/mini-shoulder-bag.webp"
     }
   ]
 }
