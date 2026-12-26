@@ -32,6 +32,8 @@ Edit **catalog.json**, retain stable IDs and store WebP images under the shop an
 
 Mini Billy fetches [catalog.json](https://raw.githubusercontent.com/musabibnusiraj/mini-billy-catalog/main/catalog.json) and downloads WebP images on demand. Keep existing image paths stable for sample shops. Publish images before adding their IDs to the JSON. Use whole LKR amounts expressed in minor units. Keep each file under 1 MiB and images at most 2048 pixels on either side.
 
+For phone and tablet product tiles, export from the original image as WebP with a maximum long edge of 288 px. Keep the aspect ratio and avoid enlarging smaller images. Start at quality 80 and increase it if fine details or lettering become hard to read. Avoid repeatedly recompressing existing WebP files.
+
 A first download requires internet access. When used, catalog data refreshes after one hour and images after seven days. If refresh fails, the app uses the last valid copy. Saving or importing a product copies the selected photo into the shop's own storage. Updates to the public catalog leave saved products unchanged.
 
 ## Previews
