@@ -47,6 +47,10 @@
       "name": "Stationery & books"
     },
     {
+      "id": "communication",
+      "name": "Communication & print shop"
+    },
+    {
       "id": "beauty",
       "name": "Salon & beauty"
     },
@@ -1867,6 +1871,204 @@
       "costMinor": 175000,
       "trackStock": true,
       "image": "fancy/bags-wallets/mini-shoulder-bag.webp"
+    },
+    {
+      "id": "communication/a4-photocopy-b-w",
+      "shop": "communication",
+      "category": "Photocopies",
+      "name": "A4 Photocopy (B/W)",
+      "unit": "pcs",
+      "priceMinor": 1000,
+      "costMinor": 400,
+      "trackStock": false,
+      "image": "communication/photocopies/a4-photocopy-b-w.webp"
+    },
+    {
+      "id": "communication/a4-photocopy-double-sided-b-w",
+      "shop": "communication",
+      "category": "Photocopies",
+      "name": "A4 Photocopy Double-Sided (B/W)",
+      "unit": "pcs",
+      "priceMinor": 1500,
+      "costMinor": 700,
+      "trackStock": false,
+      "image": "communication/photocopies/a4-photocopy-double-sided-b-w.webp"
+    },
+    {
+      "id": "communication/a4-printout-b-w",
+      "shop": "communication",
+      "category": "Printouts",
+      "name": "A4 Printout (B/W)",
+      "unit": "pcs",
+      "priceMinor": 2000,
+      "costMinor": 600,
+      "trackStock": false,
+      "image": "communication/printouts/a4-printout-b-w.webp"
+    },
+    {
+      "id": "communication/a4-printout-colour",
+      "shop": "communication",
+      "category": "Printouts",
+      "name": "A4 Printout (Colour)",
+      "unit": "pcs",
+      "priceMinor": 8000,
+      "costMinor": 3500,
+      "trackStock": false,
+      "image": "communication/printouts/a4-printout-colour.webp"
+    },
+    {
+      "id": "communication/a4-photocopy-colour",
+      "shop": "communication",
+      "category": "Photocopies",
+      "name": "A4 Photocopy (Colour)",
+      "unit": "pcs",
+      "priceMinor": 6000,
+      "costMinor": 3000,
+      "trackStock": false,
+      "image": "communication/photocopies/a4-photocopy-colour.webp"
+    },
+    {
+      "id": "communication/a3-photocopy-b-w",
+      "shop": "communication",
+      "category": "Photocopies",
+      "name": "A3 Photocopy (B/W)",
+      "unit": "pcs",
+      "priceMinor": 3000,
+      "costMinor": 1200,
+      "trackStock": false,
+      "image": "communication/photocopies/a3-photocopy-b-w.webp"
+    },
+    {
+      "id": "communication/a3-printout-colour",
+      "shop": "communication",
+      "category": "Printouts",
+      "name": "A3 Printout (Colour)",
+      "unit": "pcs",
+      "priceMinor": 18000,
+      "costMinor": 8000,
+      "trackStock": false,
+      "image": "communication/printouts/a3-printout-colour.webp"
+    },
+    {
+      "id": "communication/passport-photos-4",
+      "shop": "communication",
+      "category": "Photo printing",
+      "name": "Passport Photos (4)",
+      "unit": "pack",
+      "priceMinor": 40000,
+      "costMinor": 12000,
+      "trackStock": false,
+      "image": "communication/photo-printing/passport-photos-4.webp"
+    },
+    {
+      "id": "communication/photo-print-4x6",
+      "shop": "communication",
+      "category": "Photo printing",
+      "name": "Photo Print 4x6",
+      "unit": "pcs",
+      "priceMinor": 10000,
+      "costMinor": 4000,
+      "trackStock": false,
+      "image": "communication/photo-printing/photo-print-4x6.webp"
+    },
+    {
+      "id": "communication/document-scan-page",
+      "shop": "communication",
+      "category": "Document scanning",
+      "name": "Document Scan (Page)",
+      "unit": "pcs",
+      "priceMinor": 4000,
+      "costMinor": 0,
+      "trackStock": false,
+      "image": "communication/document-scanning/document-scan-page.webp"
+    },
+    {
+      "id": "communication/a4-laminating",
+      "shop": "communication",
+      "category": "Laminating & binding",
+      "name": "A4 Laminating",
+      "unit": "pcs",
+      "priceMinor": 12000,
+      "costMinor": 4500,
+      "trackStock": false,
+      "image": "communication/laminating-binding/a4-laminating.webp"
+    },
+    {
+      "id": "communication/id-card-laminating",
+      "shop": "communication",
+      "category": "Laminating & binding",
+      "name": "ID Card Laminating",
+      "unit": "pcs",
+      "priceMinor": 6000,
+      "costMinor": 2000,
+      "trackStock": false,
+      "image": "communication/laminating-binding/id-card-laminating.webp"
+    },
+    {
+      "id": "communication/spiral-binding",
+      "shop": "communication",
+      "category": "Laminating & binding",
+      "name": "Spiral Binding",
+      "unit": "pcs",
+      "priceMinor": 25000,
+      "costMinor": 10000,
+      "trackStock": false,
+      "image": "communication/laminating-binding/spiral-binding.webp"
+    },
+    {
+      "id": "communication/typing-page",
+      "shop": "communication",
+      "category": "Typing & design",
+      "name": "Typing (Page)",
+      "unit": "pcs",
+      "priceMinor": 15000,
+      "costMinor": 0,
+      "trackStock": false,
+      "image": "communication/typing-design/typing-page.webp"
+    },
+    {
+      "id": "communication/cv-design",
+      "shop": "communication",
+      "category": "Typing & design",
+      "name": "CV Design",
+      "unit": "pcs",
+      "priceMinor": 75000,
+      "costMinor": 0,
+      "trackStock": false,
+      "image": "communication/typing-design/cv-design.webp"
+    },
+    {
+      "id": "communication/phone-top-up",
+      "shop": "communication",
+      "category": "Phone top-ups",
+      "name": "Phone Top-up",
+      "unit": "pcs",
+      "priceMinor": 10000,
+      "costMinor": 9600,
+      "trackStock": false,
+      "image": "communication/phone-top-ups/phone-top-up.webp"
+    },
+    {
+      "id": "communication/a4-envelope",
+      "shop": "communication",
+      "category": "Office supplies",
+      "name": "A4 Envelope",
+      "unit": "pcs",
+      "priceMinor": 2000,
+      "costMinor": 1000,
+      "trackStock": true,
+      "image": "communication/office-supplies/a4-envelope.webp"
+    },
+    {
+      "id": "communication/plastic-file-folder",
+      "shop": "communication",
+      "category": "Office supplies",
+      "name": "Plastic File Folder",
+      "unit": "pcs",
+      "priceMinor": 12000,
+      "costMinor": 7000,
+      "trackStock": true,
+      "image": "communication/office-supplies/plastic-file-folder.webp"
     }
   ]
 }
