@@ -27,6 +27,10 @@
       "name": "Clothing & fashion"
     },
     {
+      "id": "jewellery",
+      "name": "Jewellery"
+    },
+    {
       "id": "hardware",
       "name": "Hardware & building"
     },
@@ -1459,6 +1463,105 @@
       "costMinor": 22000,
       "trackStock": true,
       "image": "general/other/batteries-aa-4.webp"
+    },
+    {
+      "id": "jewellery/22k-gold-ring-4g",
+      "shop": "jewellery",
+      "category": "Rings",
+      "name": "22K Gold Ring 4g",
+      "unit": "pcs",
+      "priceMinor": 12800000,
+      "costMinor": 11800000,
+      "trackStock": true,
+      "image": "jewellery/rings/22k-gold-ring-4g.webp"
+    },
+    {
+      "id": "jewellery/gold-stud-earrings",
+      "shop": "jewellery",
+      "category": "Earrings",
+      "name": "Gold Stud Earrings",
+      "unit": "pcs",
+      "priceMinor": 6400000,
+      "costMinor": 5800000,
+      "trackStock": true,
+      "image": "jewellery/earrings/gold-stud-earrings.webp"
+    },
+    {
+      "id": "jewellery/gold-heart-pendant",
+      "shop": "jewellery",
+      "category": "Pendants",
+      "name": "Gold Heart Pendant",
+      "unit": "pcs",
+      "priceMinor": 4800000,
+      "costMinor": 4300000,
+      "trackStock": true,
+      "image": "jewellery/pendants/gold-heart-pendant.webp"
+    },
+    {
+      "id": "jewellery/gold-chain-8g",
+      "shop": "jewellery",
+      "category": "Chains & necklaces",
+      "name": "Gold Chain 8g",
+      "unit": "pcs",
+      "priceMinor": 25600000,
+      "costMinor": 23800000,
+      "trackStock": true,
+      "image": "jewellery/chains-necklaces/gold-chain-8g.webp"
+    },
+    {
+      "id": "jewellery/gold-bangle-10g",
+      "shop": "jewellery",
+      "category": "Bangles",
+      "name": "Gold Bangle 10g",
+      "unit": "pcs",
+      "priceMinor": 32000000,
+      "costMinor": 29800000,
+      "trackStock": true,
+      "image": "jewellery/bangles/gold-bangle-10g.webp"
+    },
+    {
+      "id": "jewellery/silver-anklets-pair",
+      "shop": "jewellery",
+      "category": "Silver",
+      "name": "Silver Anklets (Pair)",
+      "unit": "pcs",
+      "priceMinor": 650000,
+      "costMinor": 420000,
+      "trackStock": true,
+      "image": "jewellery/silver/silver-anklets-pair.webp"
+    },
+    {
+      "id": "jewellery/silver-ring-blue-stone",
+      "shop": "jewellery",
+      "category": "Silver",
+      "name": "Silver Ring (Blue Stone)",
+      "unit": "pcs",
+      "priceMinor": 350000,
+      "costMinor": 210000,
+      "trackStock": true,
+      "image": "jewellery/silver/silver-ring-blue-stone.webp"
+    },
+    {
+      "id": "jewellery/pearl-necklace",
+      "shop": "jewellery",
+      "category": "Chains & necklaces",
+      "name": "Pearl Necklace",
+      "unit": "pcs",
+      "priceMinor": 1850000,
+      "costMinor": 1250000,
+      "trackStock": true,
+      "image": "jewellery/chains-necklaces/pearl-necklace.webp"
+    },
+    {
+      "id": "jewellery/diamond-ring",
+      "shop": "jewellery",
+      "category": "Rings",
+      "name": "Diamond Ring",
+      "unit": "pcs",
+      "priceMinor": 28500000,
+      "costMinor": 24000000,
+      "trackStock": true,
+      "image": "jewellery/rings/diamond-ring.webp"
     }
   ]
 }
