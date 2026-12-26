@@ -23,6 +23,10 @@
       "name": "Mobile & electronics"
     },
     {
+      "id": "computer",
+      "name": "Computer Accessories"
+    },
+    {
       "id": "clothing",
       "name": "Clothing & fashion"
     },
@@ -1562,6 +1566,193 @@
       "costMinor": 24000000,
       "trackStock": true,
       "image": "jewellery/rings/diamond-ring.webp"
+    },
+    {
+      "id": "computer/usb-keyboard",
+      "shop": "computer",
+      "category": "Keyboards",
+      "name": "USB Keyboard",
+      "unit": "pcs",
+      "priceMinor": 240000,
+      "costMinor": 165000,
+      "trackStock": true,
+      "image": "computer/keyboards/usb-keyboard.webp"
+    },
+    {
+      "id": "computer/wireless-mouse",
+      "shop": "computer",
+      "category": "Mice & mouse pads",
+      "name": "Wireless Mouse",
+      "unit": "pcs",
+      "priceMinor": 185000,
+      "costMinor": 125000,
+      "trackStock": true,
+      "image": "computer/mice-mouse-pads/wireless-mouse.webp"
+    },
+    {
+      "id": "computer/hdmi-cable-2m",
+      "shop": "computer",
+      "category": "Cables",
+      "name": "HDMI Cable 2m",
+      "unit": "pcs",
+      "priceMinor": 120000,
+      "costMinor": 75000,
+      "trackStock": true,
+      "image": "computer/cables/hdmi-cable-2m.webp"
+    },
+    {
+      "id": "computer/usb-flash-drive-64gb",
+      "shop": "computer",
+      "category": "Storage",
+      "name": "USB Flash Drive 64GB",
+      "unit": "pcs",
+      "priceMinor": 220000,
+      "costMinor": 160000,
+      "trackStock": true,
+      "image": "computer/storage/usb-flash-drive-64gb.webp"
+    },
+    {
+      "id": "computer/mouse-pad",
+      "shop": "computer",
+      "category": "Mice & mouse pads",
+      "name": "Mouse Pad",
+      "unit": "pcs",
+      "priceMinor": 45000,
+      "costMinor": 25000,
+      "trackStock": true,
+      "image": "computer/mice-mouse-pads/mouse-pad.webp"
+    },
+    {
+      "id": "computer/usb-c-hub-4-port",
+      "shop": "computer",
+      "category": "Adapters & hubs",
+      "name": "USB-C Hub 4 Port",
+      "unit": "pcs",
+      "priceMinor": 380000,
+      "costMinor": 270000,
+      "trackStock": true,
+      "image": "computer/adapters-hubs/usb-c-hub-4-port.webp"
+    },
+    {
+      "id": "computer/usb-headset",
+      "shop": "computer",
+      "category": "Headsets",
+      "name": "USB Headset",
+      "unit": "pcs",
+      "priceMinor": 350000,
+      "costMinor": 240000,
+      "trackStock": true,
+      "image": "computer/headsets/usb-headset.webp"
+    },
+    {
+      "id": "computer/hd-webcam",
+      "shop": "computer",
+      "category": "Webcams",
+      "name": "HD Webcam",
+      "unit": "pcs",
+      "priceMinor": 490000,
+      "costMinor": 345000,
+      "trackStock": true,
+      "image": "computer/webcams/hd-webcam.webp"
+    },
+    {
+      "id": "computer/laptop-stand",
+      "shop": "computer",
+      "category": "Laptop accessories",
+      "name": "Laptop Stand",
+      "unit": "pcs",
+      "priceMinor": 280000,
+      "costMinor": 195000,
+      "trackStock": true,
+      "image": "computer/laptop-accessories/laptop-stand.webp"
+    },
+    {
+      "id": "computer/laptop-sleeve-15-6-inch",
+      "shop": "computer",
+      "category": "Laptop accessories",
+      "name": "Laptop Sleeve 15.6 inch",
+      "unit": "pcs",
+      "priceMinor": 210000,
+      "costMinor": 140000,
+      "trackStock": true,
+      "image": "computer/laptop-accessories/laptop-sleeve-15-6-inch.webp"
+    },
+    {
+      "id": "computer/usb-c-to-hdmi-adapter",
+      "shop": "computer",
+      "category": "Adapters & hubs",
+      "name": "USB-C to HDMI Adapter",
+      "unit": "pcs",
+      "priceMinor": 290000,
+      "costMinor": 195000,
+      "trackStock": true,
+      "image": "computer/adapters-hubs/usb-c-to-hdmi-adapter.webp"
+    },
+    {
+      "id": "computer/24-inch-full-hd-monitor",
+      "shop": "computer",
+      "category": "Monitors",
+      "name": "24 inch Full HD Monitor",
+      "unit": "pcs",
+      "priceMinor": 3950000,
+      "costMinor": 3350000,
+      "trackStock": true,
+      "image": "computer/monitors/24-inch-full-hd-monitor.webp"
+    },
+    {
+      "id": "computer/micro-atx-motherboard",
+      "shop": "computer",
+      "category": "Motherboards",
+      "name": "Micro ATX Motherboard",
+      "unit": "pcs",
+      "priceMinor": 2850000,
+      "costMinor": 2400000,
+      "trackStock": true,
+      "image": "computer/motherboards/micro-atx-motherboard.webp"
+    },
+    {
+      "id": "computer/8gb-ddr4-desktop-ram",
+      "shop": "computer",
+      "category": "RAM",
+      "name": "8GB DDR4 Desktop RAM",
+      "unit": "pcs",
+      "priceMinor": 650000,
+      "costMinor": 510000,
+      "trackStock": true,
+      "image": "computer/ram/8gb-ddr4-desktop-ram.webp"
+    },
+    {
+      "id": "computer/15-6-inch-laptop-display",
+      "shop": "computer",
+      "category": "Replacement displays",
+      "name": "15.6 inch Laptop Display",
+      "unit": "pcs",
+      "priceMinor": 2350000,
+      "costMinor": 1850000,
+      "trackStock": true,
+      "image": "computer/replacement-displays/15-6-inch-laptop-display.webp"
+    },
+    {
+      "id": "computer/usb-desktop-microphone",
+      "shop": "computer",
+      "category": "Microphones",
+      "name": "USB Desktop Microphone",
+      "unit": "pcs",
+      "priceMinor": 590000,
+      "costMinor": 425000,
+      "trackStock": true,
+      "image": "computer/microphones/usb-desktop-microphone.webp"
+    },
+    {
+      "id": "computer/usb-desktop-speaker",
+      "shop": "computer",
+      "category": "Speakers",
+      "name": "USB Desktop Speaker",
+      "unit": "pcs",
+      "priceMinor": 320000,
+      "costMinor": 220000,
+      "trackStock": true,
+      "image": "computer/speakers/usb-desktop-speaker.webp"
     }
   ]
 }
